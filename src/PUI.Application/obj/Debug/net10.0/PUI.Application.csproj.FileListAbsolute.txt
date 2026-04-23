@@ -1,0 +1,15 @@
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/bin/Debug/net10.0/PUI.Application.deps.json
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/bin/Debug/net10.0/PUI.Application.dll
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/bin/Debug/net10.0/PUI.Application.pdb
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/bin/Debug/net10.0/PUI.Domain.dll
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/bin/Debug/net10.0/PUI.Domain.pdb
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.csproj.AssemblyReference.cache
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.AssemblyInfoInputs.cache
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.AssemblyInfo.cs
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.csproj.CoreCompileInputs.cache
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Appl.CE03D495.Up2Date
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.dll
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/refint/PUI.Application.dll
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/PUI.Application.pdb
+/Users/josecruzambrocio/Workspace/dotnet/API PUI/src/PUI.Application/obj/Debug/net10.0/ref/PUI.Application.dll

@@ -1,0 +1,28 @@
+@API_HostAddress = http://localhost:5082
+
+## Iniciar sesión
+POST {{API_HostAddress}}/activar-reporte
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJqdGkiOiJlM2RiNTY2YS0xZjkwLTQ2MDgtYTJkYS04MzhmZTgxYzE4YTMiLCJpYXQiOjE3NzY1NDc0OTksIm5iZiI6MTc3NjU0NzQ5OSwiZXhwIjoxNzc2NTUxMDk5LCJpc3MiOiJQVUktSW5zdGl0dWNpb24iLCJhdWQiOiJQVUkifQ.hEiGZslULE9J-LlPMx3ze3Li_bYM9a-RFmZflO6y4YA
+
+{
+    "id": "FUB-550e8400-e29b-41d4-a716-446655440001",
+    "curp": "GOCA850101HDFRRR01",
+    "nombre": "Juana",
+    "primer_apellido": "Marcial",
+    "segundo_apellido": "López",
+    "fecha_nacimiento": "1985-01-01",
+    "fecha_desaparicion": "2025-03-15",
+    "lugar_nacimiento": "CIUDAD DE MEXICO",
+    "sexo_asignado": "H",
+    "telefono": "+525512345678",
+    "correo": "familiar@ejemplo.mx",
+    "direccion": "Av. Insurgentes Sur 1234, Del Valle",
+    "calle": "Insurgentes Sur",
+    "numero": "1234",
+    "colonia": "Del Valle",
+    "codigo_postal": "03100",
+    "municipio_o_alcaldia": "Benito Juárez",
+    "entidad_federativa": "Ciudad de México"
+}

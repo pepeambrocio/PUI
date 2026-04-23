@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PUI.API/PUI.API.csproj" />
+  <Project Path="PUI.Application/PUI.Application.csproj" />
+  <Project Path="PUI.Domain/PUI.Domain.csproj" />
+  <Project Path="PUI.Infrastructure/PUI.Infrastructure.csproj" />
+</Solution>

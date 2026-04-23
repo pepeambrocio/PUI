@@ -1,0 +1,11 @@
+@API_HostAddress = http://localhost:5082
+
+## Iniciar sesión
+POST {{API_HostAddress}}/desactivar-reporte
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJqdGkiOiJlM2RiNTY2YS0xZjkwLTQ2MDgtYTJkYS04MzhmZTgxYzE4YTMiLCJpYXQiOjE3NzY1NDc0OTksIm5iZiI6MTc3NjU0NzQ5OSwiZXhwIjoxNzc2NTUxMDk5LCJpc3MiOiJQVUktSW5zdGl0dWNpb24iLCJhdWQiOiJQVUkifQ.hEiGZslULE9J-LlPMx3ze3Li_bYM9a-RFmZflO6y4YA
+
+{
+  "id": "FUB-550e8400-e29b-41d4-a716-446655440002"
+}
